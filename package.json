@@ -1,0 +1,45 @@
+const packageJson = {
+
+};
+
+"name": "wtx-lite-analyzer",
+
+"version": "3.0.0",
+
+"description": "WTX Lite Sessions Analysis API".
+
+"main": "server.js",
+
+"scripts": {
+
+},
+
+"start": "node server.js",
+
+"dev": "node server.js",
+
+"test": "echo "No test specified\" && exit 0"
+
+"dependencies": {
+
+},
+
+"express": "^4.18.2",
+
+"axios": "^1.6.2",
+
+"cors": "^2.8.5",
+
+"mathjs": "^11.11.0"
+
+"engines": {
+
+},
+
+"node": "18.x"
+
+"keywords": ["wtx", "tai-xiu", "analysis", "api"],
+
+"author": "DUNGDEVGPT",
+
+"license": "ISC"
